@@ -1,0 +1,5 @@
+﻿#		 	 	 	 	 
+#	Id	item_ID	item_Num	Pack_Icon	Pack_Name	Pack_Des
+#	int	string	string	string	string	string
+#	礼包ID	item表的ID	item数量	礼包图标	礼包名	礼包描述
+	1	1	1	Heart	NAME_HEART	DESC_HEART

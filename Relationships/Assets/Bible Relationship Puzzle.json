@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "503070662062",
+    "project_id": "bible-relationship-puzzle",
+    "storage_bucket": "bible-relationship-puzzle.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503070662062:android:673acf033a9f47bbedfc3f",
+        "android_client_info": {
+          "package_name": "com.gbs.biblerelationship"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "503070662062-a8pabem04jlua3gnbnbobll2bllmdjch.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDru0Nbebyqvu09jNkgn1Kkkz55pHWfj00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "503070662062-a8pabem04jlua3gnbnbobll2bllmdjch.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

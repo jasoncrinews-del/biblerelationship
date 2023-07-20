@@ -1,0 +1,21 @@
+//章节最新关卡
+        private Dictionary<chapterId, levelId> chapterLevel = new();
+
+if (!chapterLevel.ContainsKey(chapter))
+            {
+                chapterLevel.Add(chapter, newLevel);
+            }
+            else if(chapterLevel[chapter] < newLevel)
+            {
+                chapterLevel[chapter] = newLevel;
+            }
+
+public int GetChapterLevel(int chapter)
+        {
+            if (chapterLevel.ContainsKey(chapter))
+            {
+                return chapterLevel[chapter];
+            }
+
+            return -1;
+        }
