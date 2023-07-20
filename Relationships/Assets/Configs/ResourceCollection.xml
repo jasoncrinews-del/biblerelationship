@@ -1,0 +1,329 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<UnityGameFramework>
+  <ResourceCollection>
+    <Resources>
+      <Resource Name="GameMain/Configs" FileSystem="GameData" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/DataTables" FileSystem="GameData" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/Avatar" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree01" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree02" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree03" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree04" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree05" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree06" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree07" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree08" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree09" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree10" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree11" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree12" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FamilyTree/Tree13" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/FlyHurt" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/TreeNode" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/VFX/Eff_experience" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/VFX/Eff_win" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Entities/VFX/Eff_win_samll" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Fonts/AlfaSlabOne-Regular" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Fonts/AlfaSlabOne-Regular SDF" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Fonts/NotoSans-Bold" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Fonts/NotoSans-Bold SDF" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Fonts/SourceHanSansCN-Regular" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Fonts/SourceHanSansCN-Regular Atlas Material Outline" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Fonts/SourceHanSansCN-Regular SDF" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Localization" FileSystem="GameData" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Materials/VFX/arrowhead_M" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Materials/VFX/EFF_win" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Materials/VFX/heart_M" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Materials/VFX/icon_-1_M" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Materials/VFX/Point12_M" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Materials/VFX/right_M" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Materials/VFX/Star12_M" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Materials/VFX/Star13_M" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Materials/VFX/trail" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Scenes/Art" FileSystem="Scenes" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Scenes/Main" FileSystem="Scenes" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Shaders" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Sounds" FileSystem="Sounds" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Floor/Floor_01_D" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Floor/Floor_02_D" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Public/w32_h32" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/BG_Avatar_b" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/Black_man_001" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/Black_man_002" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/Black_man_003" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/Black_man_004" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/Black_man_005" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/Black_man_006" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/Black_oldman_001" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/Black_oldwoman_001" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/Black_woman_001" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_001" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_002" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_003" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_004" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_005" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_006" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_007" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_008" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_009" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_010" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_011" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_012" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_013" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_014" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_015" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_016" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_017" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_018" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_019" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_020" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_021" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_022" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_man_023" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_oldman_001" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_oldman_002" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_oldman_003" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_oldwoman_001" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_oldwoman_002" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_001" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_002" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_003" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_004" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_005" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_006" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_007" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_008" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_009" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_010" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_011" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_012" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_013" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_014" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_015" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_016" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Role/White_woman_017" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Tree/BG_Avatar_b" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/VFX/arrowhead" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/VFX/confetti4x4" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/VFX/heart" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/VFX/icon_-1" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/VFX/Point12" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/VFX/right" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/VFX/Star12" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/VFX/Star13" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/VFX/trail" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/Textures/Wall/wall" FileSystem="Resources" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/UIForms/MainForm" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/UIForms/ResultForm" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/UIForms/SetupForm" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/UIForms/Splash" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/UISprites/FamilyTree" FileSystem="UI" LoadType="0" Packed="True" />
+      <Resource Name="GameMain/UISprites/Loading" FileSystem="UI" LoadType="0" Packed="True" />
+    </Resources>
+    <Assets>
+      <Asset Guid="0571046317fde844e9f19beb4ff1df01" ResourceName="GameMain/Entities/VFX/Eff_win" />
+      <Asset Guid="064567d03a603ad44a3bf8efb446dd16" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="06bead7123f5b2d46b7633b51e2576a5" ResourceName="GameMain/Localization" />
+      <Asset Guid="06c4e8b7fdbe430418cbd80b51021663" ResourceName="GameMain/Materials/VFX/Point12_M" />
+      <Asset Guid="06d9d64fb950cea4ba3a0c70e11ec723" ResourceName="GameMain/Textures/Role/White_woman_017" />
+      <Asset Guid="081ed3a8744f20043a83b9ddefae690e" ResourceName="GameMain/Fonts/AlfaSlabOne-Regular SDF" />
+      <Asset Guid="0930e3f73f4433f418f217862560212e" ResourceName="GameMain/Textures/VFX/icon_-1" />
+      <Asset Guid="0934e2a794c33e6459c3a3968ce39874" ResourceName="GameMain/Sounds" />
+      <Asset Guid="0a0d75cf138c2b34a871ab35b3438ffe" ResourceName="GameMain/Textures/Role/White_man_021" />
+      <Asset Guid="0cd3e1155c84f4c49a995c7b30f42689" ResourceName="GameMain/Textures/Role/White_woman_006" />
+      <Asset Guid="0d25792f2227e1b40b68f41e18d19362" ResourceName="GameMain/Materials/VFX/right_M" />
+      <Asset Guid="1053b0070685be347ab58587156842dc" ResourceName="GameMain/Localization" />
+      <Asset Guid="1057433a5ea66d54d9e7d936637a5160" ResourceName="GameMain/Textures/Role/White_man_003" />
+      <Asset Guid="129dfcbcc11b14a44aebe1db52667343" ResourceName="GameMain/Localization" />
+      <Asset Guid="13d552d741b741c40ba818440d8d59a9" ResourceName="GameMain/Textures/Role/Black_oldwoman_001" />
+      <Asset Guid="14612dcc347ace54ba461ce302ee8038" ResourceName="GameMain/Textures/VFX/trail" />
+      <Asset Guid="14869ac0d4433f04db1704e39d03412e" ResourceName="GameMain/Localization" />
+      <Asset Guid="151675f9b72b26949be7957e2cc9c996" ResourceName="GameMain/Textures/Role/White_woman_007" />
+      <Asset Guid="188888c73d1f1ab44ad92d7de6665816" ResourceName="GameMain/Textures/VFX/confetti4x4" />
+      <Asset Guid="18dfd5a39a49140c1aee2e5879a7d95a" ResourceName="GameMain/Entities/FamilyTree/Tree10" />
+      <Asset Guid="1a9cab90b4ff40746bee8572956d3a33" ResourceName="GameMain/UIForms/Splash" />
+      <Asset Guid="1b6cbb3a7db1dd440a00589a29f3ffea" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="1cb55c5913e1ff142a751f40f68e8839" ResourceName="GameMain/Textures/Role/White_woman_004" />
+      <Asset Guid="1d0785a0a076d30438c220dc9125eed9" ResourceName="GameMain/Fonts/NotoSans-Bold SDF" />
+      <Asset Guid="1d26ace2dccd67840a4564371d489a87" ResourceName="GameMain/Textures/Role/White_woman_005" />
+      <Asset Guid="1d64be3e20395824c8adbaadd3c4fe14" ResourceName="GameMain/Fonts/AlfaSlabOne-Regular" />
+      <Asset Guid="206caea9553f149ba9b2ea6cf1cf7f76" ResourceName="GameMain/Entities/FamilyTree/Tree02" />
+      <Asset Guid="21ad38d495e475e4bbfc81def7a18f5e" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="22f016e55333db9438f61f386b10f507" ResourceName="GameMain/Textures/Role/White_man_016" />
+      <Asset Guid="2437c10dae9baa342a7fac407ecf5376" ResourceName="GameMain/Fonts/SourceHanSansCN-Regular Atlas Material Outline" />
+      <Asset Guid="26b362a5b703541e0ae4b7458eb7fb7a" ResourceName="GameMain/Entities/FamilyTree/Tree04" />
+      <Asset Guid="27466e762d5e82445817e457f3293340" ResourceName="GameMain/Sounds" />
+      <Asset Guid="2a3a8de0d22b63d4ba0df3b94fc639bd" ResourceName="GameMain/Textures/VFX/Point12" />
+      <Asset Guid="2b224dbfb4d096c45998e4344981b0ec" ResourceName="GameMain/Entities/VFX/Eff_win_samll" />
+      <Asset Guid="2d581c960f57c0942a62980828950219" ResourceName="GameMain/Materials/VFX/EFF_win" />
+      <Asset Guid="307477fd90e7f61479e0eaf694da5eac" ResourceName="GameMain/Sounds" />
+      <Asset Guid="317726f0420131041b9327e19efabe81" ResourceName="GameMain/Entities/Avatar" />
+      <Asset Guid="368f73249fa89564ea2cb7562e0505f5" ResourceName="GameMain/UIForms/ResultForm" />
+      <Asset Guid="3a60e1ddf5cace642bbd0f61ab548b33" ResourceName="GameMain/Textures/Role/White_oldwoman_001" />
+      <Asset Guid="3c698245156e28e4ea7d9e9a4bbf5539" ResourceName="GameMain/UIForms/SetupForm" />
+      <Asset Guid="3e1359a4f8282314d9ccb57c6d32fc6f" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="3e69243f115ff0c438dff81c843f3048" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="423e51afecc98f4428f56ba4a0d7c1c8" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="43d17a5e5eeaab84b97e9447040b4d11" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="44c8db52241385c45bbb14a1718f17bf" ResourceName="GameMain/Configs" />
+      <Asset Guid="468f171f29a90ba4884422c4825e0cb9" ResourceName="GameMain/Textures/Role/White_woman_013" />
+      <Asset Guid="47a09b981a42c2d4292a3bc93fd8b19d" ResourceName="GameMain/Fonts/SourceHanSansCN-Regular" />
+      <Asset Guid="48d5657398accf141871a9856b2b73d8" ResourceName="GameMain/Textures/Role/White_man_018" />
+      <Asset Guid="491dda4e28cfcd349b69815fa09038d3" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="4ec7b9da223690f4798aa52632c3a6a5" ResourceName="GameMain/Textures/Role/White_man_023" />
+      <Asset Guid="522a82ad963d5a74db33359ad33533f4" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="527209fd1ee564ffdab724ed53341645" ResourceName="GameMain/Entities/FamilyTree/Tree06" />
+      <Asset Guid="539134667241703468c8b3bd53df64b3" ResourceName="GameMain/Textures/Role/Black_oldman_001" />
+      <Asset Guid="559306cabbed70b4cbf38d66bee8307d" ResourceName="GameMain/Sounds" />
+      <Asset Guid="566815a6cb715d74bae8b10bcfd4d6fc" ResourceName="GameMain/Sounds" />
+      <Asset Guid="586460d178fab2547a25beb162888d5d" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="5876e94bccacb454d92cdca5a78e5569" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="58e5cd8682d7e114b8116c96d5b414af" ResourceName="GameMain/Materials/VFX/Star12_M" />
+      <Asset Guid="59052f2200929e14f8372ad7deebb710" ResourceName="GameMain/Textures/VFX/Star13" />
+      <Asset Guid="5adf926fd0de05548969f55f404db03a" ResourceName="GameMain/Textures/Role/White_woman_008" />
+      <Asset Guid="5be92fb8d71d5514bb7ca42588b5b63d" ResourceName="GameMain/Textures/Role/White_man_009" />
+      <Asset Guid="5c13eed3e5dfc4743ab40ad0a8d73e81" ResourceName="GameMain/DataTables" />
+      <Asset Guid="5dcd89912e222bf4c87f76db4044bc5e" ResourceName="GameMain/Localization" />
+      <Asset Guid="5dd308f3e792ce246be39f464a8e982b" ResourceName="GameMain/Entities/FlyHurt" />
+      <Asset Guid="5eb3e6dfc45022341bee60449e304c05" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="5eb7bdab03ca7ea498eafabcce35d40a" ResourceName="GameMain/Textures/VFX/right" />
+      <Asset Guid="606fe545997454345bfbd6d37b5e637c" ResourceName="GameMain/Textures/Role/White_man_017" />
+      <Asset Guid="608caaf9a708b314fa0302470b378527" ResourceName="GameMain/Sounds" />
+      <Asset Guid="61c43e316219d654a9b4761c3b170c90" ResourceName="GameMain/Textures/VFX/Star12" />
+      <Asset Guid="63b97865c6b3a594a8d0710a69305e55" ResourceName="GameMain/Textures/Role/White_man_019" />
+      <Asset Guid="65a7b4d79c07247a9ab9aa57899d1ae6" ResourceName="GameMain/Entities/FamilyTree/Tree13" />
+      <Asset Guid="65dfdd2898d2b489790c47761428e16e" ResourceName="GameMain/Entities/FamilyTree/Tree12" />
+      <Asset Guid="661f80a8a83abe54f960d62ca1979446" ResourceName="GameMain/DataTables" />
+      <Asset Guid="66b96bc66a7627c45bacf2d4e8c04131" ResourceName="GameMain/Textures/Tree/BG_Avatar_b" />
+      <Asset Guid="67599f2c99070f64abebf369286eb30c" ResourceName="GameMain/Fonts/NotoSans-Bold" />
+      <Asset Guid="688a60c75456e4440be81f21b9666657" ResourceName="GameMain/Textures/Role/Black_man_006" />
+      <Asset Guid="6949377ff4d17874bb0a704f0a0304e6" ResourceName="GameMain/Sounds" />
+      <Asset Guid="69657de868e854f43b15ec220d318d59" ResourceName="GameMain/Textures/Wall/wall" />
+      <Asset Guid="6af4746e37b5af54ead4d689f316664f" ResourceName="GameMain/Textures/Role/White_woman_016" />
+      <Asset Guid="6c8a689c77d152544879affaea22f0ae" ResourceName="GameMain/UIForms/MainForm" />
+      <Asset Guid="6cad6e501eb31aa439417eeab103d09b" ResourceName="GameMain/Sounds" />
+      <Asset Guid="6f82369a282a9b948a074b62e8f7ec50" ResourceName="GameMain/Textures/Role/White_woman_010" />
+      <Asset Guid="713b07a81712dff42b725f0169cb1d0c" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="714b0fc1577df0b4ebe70f92d652b3cf" ResourceName="GameMain/DataTables" />
+      <Asset Guid="74f3e9b36c45e804795cf3802d3b2fce" ResourceName="GameMain/Textures/Role/White_man_005" />
+      <Asset Guid="761ecbbf08ed77c48b9216b83209c636" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="7810aff9456ef09439d7da8740b87791" ResourceName="GameMain/Sounds" />
+      <Asset Guid="79be808cdd36aad40a029d52a48355b3" ResourceName="GameMain/Sounds" />
+      <Asset Guid="7a7455e52e2ebdd4e921134f1f6dc1d0" ResourceName="GameMain/Textures/Role/Black_man_003" />
+      <Asset Guid="7ac8cf256f72040418fc0522334e3396" ResourceName="GameMain/DataTables" />
+      <Asset Guid="7be7a66ba4f6a31428de933f60381f1e" ResourceName="GameMain/Sounds" />
+      <Asset Guid="7fc128ed6f716624184de71dd6092f9d" ResourceName="GameMain/Sounds" />
+      <Asset Guid="7fd11dc5d29076d469d414dec2818f11" ResourceName="GameMain/Configs" />
+      <Asset Guid="814029ad315df6a429ac095e659610ab" ResourceName="GameMain/UISprites/Loading" />
+      <Asset Guid="81bf394705544e544af841bd26fb2a5b" ResourceName="GameMain/Textures/Role/White_man_020" />
+      <Asset Guid="834a9a561e61b2e48b99c92b35d0d7a9" ResourceName="GameMain/Textures/Role/White_woman_001" />
+      <Asset Guid="84357503b58ecac42a2c5829d52c406b" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="8444fb69c3ffddd4698ef64a52c3a65a" ResourceName="GameMain/Textures/Role/White_oldman_001" />
+      <Asset Guid="852c22b6b9da43842b196c4e4550c251" ResourceName="GameMain/Textures/Role/White_woman_002" />
+      <Asset Guid="867880960162ffd4494ea6bc74347d28" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="86e1273ff056a6d47adbd411a93819a7" ResourceName="GameMain/Sounds" />
+      <Asset Guid="88ab137c561abfe4d97b8dc37525b487" ResourceName="GameMain/Materials/VFX/icon_-1_M" />
+      <Asset Guid="88b22e331eede404c90fce1216ce7115" ResourceName="GameMain/Entities/TreeNode" />
+      <Asset Guid="8b1388cb6e6cdf444955542eb49ed9a2" ResourceName="GameMain/Entities/VFX/Eff_experience" />
+      <Asset Guid="8e114ded6a865324588170636872943c" ResourceName="GameMain/DataTables" />
+      <Asset Guid="8e134c8f2c57e234ab13d23b82f5e5a1" ResourceName="GameMain/Entities/FamilyTree/Tree01" />
+      <Asset Guid="8e35723b4d4ab684c8182e9ae9ced06e" ResourceName="GameMain/DataTables" />
+      <Asset Guid="8f3ad8e26da3a8145b2d965576c2008d" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="90f5d5b6112eb2e47950c72a0fd8e2de" ResourceName="GameMain/Sounds" />
+      <Asset Guid="9135c84494f7f6e48a85502d7c44862f" ResourceName="GameMain/DataTables" />
+      <Asset Guid="9235002c3bbe24346b213bd9e00c0a09" ResourceName="GameMain/Textures/Role/White_woman_009" />
+      <Asset Guid="935f6891ca70e6a45a5a231c61e06557" ResourceName="GameMain/Sounds" />
+      <Asset Guid="9423829017e4a23408db3b81152e298b" ResourceName="GameMain/Textures/Role/White_man_008" />
+      <Asset Guid="95c899f512455db41a8b7568bb1dcfc1" ResourceName="GameMain/Textures/Public/w32_h32" />
+      <Asset Guid="974cd2887d1c76443a9c6d2fac0e76eb" ResourceName="GameMain/Textures/Role/White_man_011" />
+      <Asset Guid="979d73b51d488994c8f27424c24d5ded" ResourceName="GameMain/Sounds" />
+      <Asset Guid="97d117308cf86924289e81e7e71dd5dd" ResourceName="GameMain/DataTables" />
+      <Asset Guid="9906ba1f25ecc1c4ba68d51371f3c72a" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="9b433f0bb7fef6f4085c316a0d88c307" ResourceName="GameMain/DataTables" />
+      <Asset Guid="9b5e4a7091b7df242a35283fc50b8d47" ResourceName="GameMain/Textures/Role/White_man_001" />
+      <Asset Guid="9be2e1e45f4edd74c8764538ad306b78" ResourceName="GameMain/Localization" />
+      <Asset Guid="9c3faac13c8ced84a9f3018303b7bb98" ResourceName="GameMain/DataTables" />
+      <Asset Guid="9d5605029465fd44eb298e0c6e8076c8" ResourceName="GameMain/DataTables" />
+      <Asset Guid="a029650f92fbf8d45b69b745232981ff" ResourceName="GameMain/Textures/Role/White_woman_014" />
+      <Asset Guid="a33e23ae848110243820cda82120b105" ResourceName="GameMain/DataTables" />
+      <Asset Guid="a476d54498f9aca4fa9ad18d8d02ebbd" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="a5b8a4604da397340ad8a9923d55caaf" ResourceName="GameMain/Textures/VFX/arrowhead" />
+      <Asset Guid="a631137b8deacd44cba0f99fb3312bab" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="a674f32f8d629604aba50be3143ec41f" ResourceName="GameMain/Textures/Role/Black_man_005" />
+      <Asset Guid="a88e30d15165dfc46b9707e9bdb8a2ef" ResourceName="GameMain/Localization" />
+      <Asset Guid="aa335966ecfd2c14b94a2d31972f3848" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="aa55111e243531b49b12d2aebd8f63cd" ResourceName="GameMain/Sounds" />
+      <Asset Guid="ab1b151e9ee7c4d34ab5d9115502e3ce" ResourceName="GameMain/Entities/FamilyTree/Tree05" />
+      <Asset Guid="ab47f3a8778473d47a3cbfa4585a3084" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="aea5e0551d7a4d442850ee32ee264f04" ResourceName="GameMain/DataTables" />
+      <Asset Guid="b2187ef40020aee4290f9204491075bb" ResourceName="GameMain/DataTables" />
+      <Asset Guid="b27a8ee31707b1846ba7e7c04f1904ab" ResourceName="GameMain/Textures/Role/White_man_022" />
+      <Asset Guid="b68015c02472b7a4aa5dbdfac5b15d4c" ResourceName="GameMain/Textures/Role/White_woman_012" />
+      <Asset Guid="b68b99c2e57cef4419465c63c527201b" ResourceName="GameMain/Shaders" />
+      <Asset Guid="b6a8bdeb74fb60a448e642584b5cbefa" ResourceName="GameMain/Sounds" />
+      <Asset Guid="b7dc9167c77a0d34d8b25552a3138ad4" ResourceName="GameMain/Textures/Role/White_man_010" />
+      <Asset Guid="b8e2177312581cf45b1f15d5c24868ca" ResourceName="GameMain/Sounds" />
+      <Asset Guid="b94636756b9605c40b86a69043bc2409" ResourceName="GameMain/DataTables" />
+      <Asset Guid="ba3360a05fa9afd45b751dd9a0d4ca23" ResourceName="GameMain/Sounds" />
+      <Asset Guid="ba3d3d0bd3ee01745b5eac1e96b2a70b" ResourceName="GameMain/Scenes/Art" />
+      <Asset Guid="bb99f709b35549d44b38ec5b84fb11af" ResourceName="GameMain/Textures/Role/White_woman_015" />
+      <Asset Guid="bcf6435b74bcb6a41adc8077b1ed63cf" ResourceName="GameMain/Sounds" />
+      <Asset Guid="bd0629851933449bda69982f47e026d4" ResourceName="GameMain/Entities/FamilyTree/Tree11" />
+      <Asset Guid="bd6af5d577c618947b73aa60db554e51" ResourceName="GameMain/Shaders" />
+      <Asset Guid="bea8527b9ecaaee40baac19104bf64bd" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="bfc4b129a1035485398660ce430cbb30" ResourceName="GameMain/Entities/FamilyTree/Tree07" />
+      <Asset Guid="c0439261a7c134fa3813bc2fad41f694" ResourceName="GameMain/Entities/FamilyTree/Tree08" />
+      <Asset Guid="c09e35eb917ceb548af7ed19c186e9fc" ResourceName="GameMain/Textures/Role/Black_man_004" />
+      <Asset Guid="c2a65227b4d9b104284f22fda77b771f" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="c3a697a5ede7e1d4985435e1d0739bfa" ResourceName="GameMain/Textures/Role/White_man_004" />
+      <Asset Guid="c40a9f33d5853436ebc45e5e35942d9b" ResourceName="GameMain/Entities/FamilyTree/Tree03" />
+      <Asset Guid="c4524636aee09d94181377bed6343e50" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="c48acb183cb6b0947807d1882ff49179" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="c60181cd2d85fb3409690034dc889a09" ResourceName="GameMain/Materials/VFX/Star13_M" />
+      <Asset Guid="c699180ae6f296f48a8be1beb4db8c53" ResourceName="GameMain/Textures/Role/White_man_015" />
+      <Asset Guid="c826e7b64931315438c437b0014b3bec" ResourceName="GameMain/Textures/Role/White_man_012" />
+      <Asset Guid="c85a6304332fa8c4cb1e2af7f429fcde" ResourceName="GameMain/Sounds" />
+      <Asset Guid="c87bda4a879ad97438a2bd91d731e8d0" ResourceName="GameMain/Materials/VFX/arrowhead_M" />
+      <Asset Guid="c9fe097166f1644f3ba9f6889e26a5c8" ResourceName="GameMain/Entities/FamilyTree/Tree09" />
+      <Asset Guid="cabb35dcf5830f8498907a2af1eb6552" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="cdbad468302c4da43a821a771106cab9" ResourceName="GameMain/Textures/Role/White_man_013" />
+      <Asset Guid="ce78dc50c101b8e46a5355591bd807c0" ResourceName="GameMain/Textures/Floor/Floor_02_D" />
+      <Asset Guid="cf13effc638e427458a6e0ca61051370" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="cf2cc9fec65687147ae1e82d8c9dea75" ResourceName="GameMain/Materials/VFX/trail" />
+      <Asset Guid="d2076b3ef04505342a58a419a91ed1ff" ResourceName="GameMain/Textures/VFX/heart" />
+      <Asset Guid="d4f12c7a42efa8046b5d1d44ace9f718" ResourceName="GameMain/Textures/Role/White_man_006" />
+      <Asset Guid="d7b00a8440ee0164e9fffe0693f743b3" ResourceName="GameMain/Textures/Role/BG_Avatar_b" />
+      <Asset Guid="d9c899af7ba03af4390a7b22b0cde7ea" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="db2a6d75885ccd04297674f32ab042da" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="db8ebdba891bccb4cadc4f239f850ca6" ResourceName="GameMain/Textures/Role/Black_man_002" />
+      <Asset Guid="dddf3ed59952854499bf2a0a52c3f831" ResourceName="GameMain/Sounds" />
+      <Asset Guid="df159b5f59b4d444b996c7ca53c99104" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="df4fe360ff316924d93802983aedb3b8" ResourceName="GameMain/Textures/Role/White_man_014" />
+      <Asset Guid="e0ca699dee9eb3f42beee9cd72a48746" ResourceName="GameMain/Textures/Role/White_man_007" />
+      <Asset Guid="e2ce0144c04fe94499c8d13c5ac176fd" ResourceName="GameMain/Textures/Role/White_oldman_003" />
+      <Asset Guid="e3cbf51825fdbc546a1e31b1e8866c0a" ResourceName="GameMain/Textures/Floor/Floor_01_D" />
+      <Asset Guid="e4f0177073481cd48ad9ba2f4aa5c6be" ResourceName="GameMain/DataTables" />
+      <Asset Guid="e5a3c85d1b446824a969e4a1f98d5fb2" ResourceName="GameMain/DataTables" />
+      <Asset Guid="e717d52be01a81343bb75c0ff2066dc6" ResourceName="GameMain/Textures/Role/White_oldman_002" />
+      <Asset Guid="ea6ca6aaf0bf2a34da3b115763a46aab" ResourceName="GameMain/DataTables" />
+      <Asset Guid="ea9585c9c832cae49971ecb85b76696c" ResourceName="GameMain/Materials/VFX/heart_M" />
+      <Asset Guid="ebd79457dbc3a7847b9d8b6c83aa5d14" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="ee2638fa4f94df348abba6a5d40ae568" ResourceName="GameMain/Textures/Role/White_man_002" />
+      <Asset Guid="eee79dfd08149f24c9f3fbbbbfa11616" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="efde72626b9ae5848963724d530013ad" ResourceName="GameMain/Sounds" />
+      <Asset Guid="f07d26a1c3a99334ebd2538569923adf" ResourceName="GameMain/DataTables" />
+      <Asset Guid="f0cccc1acb2c1e0479e4f27820e7a776" ResourceName="GameMain/Textures/Role/Black_man_001" />
+      <Asset Guid="f16ec694277d853458f3f13ede3e606a" ResourceName="GameMain/Textures/Role/Black_woman_001" />
+      <Asset Guid="f23eb0972c6c43e47adcdaf6e0823090" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="f4648ffc5b21fa74e944056af9f495c1" ResourceName="GameMain/Fonts/SourceHanSansCN-Regular SDF" />
+      <Asset Guid="f5c31557aa3c6c94baab426daa687537" ResourceName="GameMain/Textures/Role/White_woman_011" />
+      <Asset Guid="f685dae356088bb46aceb979f4454398" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="f74efe5a130f6cd42bfb92060c937331" ResourceName="GameMain/UISprites/FamilyTree" />
+      <Asset Guid="fca39b50878bb764dac6cfab7038ddc8" ResourceName="GameMain/Scenes/Main" />
+      <Asset Guid="fd91cdc24e2073b42bf6b8ac9e35713e" ResourceName="GameMain/DataTables" />
+      <Asset Guid="fdb5edd099d06b045af609ba3172400a" ResourceName="GameMain/DataTables" />
+      <Asset Guid="fedf3d0d1f475d34b8dec46b1c49b348" ResourceName="GameMain/Textures/Role/White_woman_003" />
+      <Asset Guid="feee603b24b5e8343bf9f27f1bc7e177" ResourceName="GameMain/Textures/Role/White_oldwoman_002" />
+    </Assets>
+  </ResourceCollection>
+</UnityGameFramework>

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "33043426295",
+    "project_id": "gossip-detective",
+    "storage_bucket": "gossip-detective.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33043426295:android:b2462966196d504eb59cf2",
+        "android_client_info": {
+          "package_name": "com.gbs.gossipdetective"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "33043426295-fou3tn15bun3vpbalpjeblbgtgj4sul9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx2rMJ69OiFkNUH7PWVgrEXtI-G6KbLjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "33043426295-fou3tn15bun3vpbalpjeblbgtgj4sul9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

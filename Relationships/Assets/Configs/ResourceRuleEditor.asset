@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b93107d7bc31740838a156d99e161c, type: 3}
+  m_Name: ResourceRuleEditor
+  m_EditorClassIdentifier: 
+  rules:
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: GameData
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Configs
+    loadType: 0
+    packed: 1
+    filterType: 0
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: GameData
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/DataTables
+    loadType: 0
+    packed: 1
+    filterType: 0
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: Resources
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Entities
+    loadType: 0
+    packed: 1
+    filterType: 1
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: UI
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Fonts
+    loadType: 0
+    packed: 1
+    filterType: 1
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: GameData
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Localization
+    loadType: 0
+    packed: 1
+    filterType: 0
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: Resources
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Materials
+    loadType: 0
+    packed: 1
+    filterType: 1
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: Resources
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Meshes
+    loadType: 0
+    packed: 1
+    filterType: 1
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: Sounds
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Music
+    loadType: 0
+    packed: 1
+    filterType: 1
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: Scenes
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Scenes
+    loadType: 0
+    packed: 1
+    filterType: 1
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: Resources
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Shaders
+    loadType: 0
+    packed: 1
+    filterType: 0
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: Sounds
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Sounds
+    loadType: 0
+    packed: 1
+    filterType: 0
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: Resources
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/Textures
+    loadType: 0
+    packed: 1
+    filterType: 1
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: UI
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/UIForms
+    loadType: 0
+    packed: 1
+    filterType: 1
+    searchPatterns: '*.*'
+  - valid: 1
+    name: 
+    variant: 
+    fileSystem: UI
+    groups: 
+    assetsDirectoryPath: Assets/GameMain/UISprites
+    loadType: 0
+    packed: 1
+    filterType: 2
+    searchPatterns: '*.*'

@@ -1,0 +1,5 @@
+﻿#		 	 	 	 
+#	Id	ItemType	Icon	Name	Des
+#	int	int	string	string	string
+#	物品id	物品类型	物品图标	物品名称	物品描述
+	1	2	Heart	NAME_HEART	DESC_HEART
