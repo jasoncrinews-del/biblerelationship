@@ -1,0 +1,9 @@
+﻿#		 	 	 
+#	Id	KEY	PARAMS	Des
+#	int	string	string	string
+#	id	变量名	参数	描述
+	1	INTER_AD_NEW_PROTECT_STAGE_1	2	第一阶段：前2关（level1-2）
+	2	INTER_AD_NEW_PROTECT_STAGE_1_FREQ	0	第一阶段的插屏广告频次
+	3	INTER_AD_NEW_PROTECT_STAGE_2_FREQ	1	每1关弹一次插屏
+	4	INITIAL_LOVE_CHANCE	3	初始爱心个数
+	5	TIPS_AD_TIMES	1	提示要求看广告次数：1次

@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Dictionaries>
+  <Dictionary Language= "English">
+    <String Key= "Tips_Father_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's father." />
+    <String Key= "Tips_Mother_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's mother." />
+    <String Key= "Tips_Uncle_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's uncle." />
+    <String Key= "Tips_Father-in-law_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's father-in-law." />
+    <String Key= "Tips_Wife_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's wife." />
+    <String Key= "Tips_Sister_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's sister." />
+    <String Key= "Tips_Blood_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; and &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; are related by blood." />
+    <String Key= "Tips_Blood_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; and &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; are not related by blood." />
+    <String Key= "Tips_Aunt_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's aunt." />
+    <String Key= "Tips_Grandma_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's grandma." />
+    <String Key= "Tips_Married_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is not married." />
+    <String Key= "Tips_Married_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is married to &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt;." />
+    <String Key= "Tips_Children_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; and &lt;b&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;/b&gt; are &lt;color=#005500&gt;&lt;u&gt;{2}&lt;/u&gt;&lt;color=#000000&gt; 's children." />
+    <String Key= "Tips_Doctor_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s child work as a doctor." />
+    <String Key= "Tips_Doctor_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; married a doctor." />
+    <String Key= "Tips_Married_3" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is not married with &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt;." />
+    <String Key= "Tips_Hair_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s daughter inherited her mother's hair color." />
+    <String Key= "Tips_Girlfriend_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's girlfriend." />
+    <String Key= "Tips_Children_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's child." />
+    <String Key= "Tips_Married_4" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is also married to &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt;." />
+    <String Key= "Tips_HipHop_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s child likes Hip-Hop." />
+    <String Key= "Tips_Hair_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s wife has long hair." />
+    <String Key= "Tips_Daughter_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has a daughter." />
+    <String Key= "Tips_Son_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has a son." />
+    <String Key= "Tips_Daughter_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has no daughter." />
+    <String Key= "Tips_Son_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has no son." />
+    <String Key= "Tips_Chef_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; married a chef." />
+    <String Key= "Tips_Student_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s child is a student." />
+    <String Key= "Tips_Children_3" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has no child." />
+    <String Key= "Tips_Mother_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s mother wears glasses." />
+    <String Key= "Tips_Daughter_3" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's daughter." />
+    <String Key= "Tips_Older_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is older than &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt;." />
+    <String Key= "Tips_Younger_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is younger than &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt;." />
+    <String Key= "Tips_Older_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s husband is older than her girlfriend." />
+    <String Key= "Tips_Text_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; jumped to his death, you're investigating peoples around him." />
+    <String Key= "Tips_Father_2" Value="Actually, &lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's father." />
+    <String Key= "Tips_Text_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is a serial killer, you're investigating his family relations." />
+    <String Key= "Tips_Older_3" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s father is older than &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's mother." />
+    <String Key= "Tips_Text_3" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is missing, you're investigating peoples around her." />
+    <String Key= "Tips_Wife_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has three wives." />
+    <String Key= "Tips_Text_4" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is dead, you're investigating peoples around him." />
+    <String Key= "Tips_Sister_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's sister-in-law." />
+    <String Key= "Tips_Children_4" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has three children." />
+    <String Key= "Tips_Text_5" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is missing, you're investigating peoples around him." />
+    <String Key= "Tips_Children_5" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s children are all girls." />
+    <String Key= "Tips_Children_6" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt;'s children are all boys." />
+    <String Key= "Tips_Grandpa_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's grandpa." />
+    <String Key= "Tips_Cousin_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's cousin." />
+    <String Key= "Tips_Grandson_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's grandson." />
+    <String Key= "Tips_Brother_1" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's elder brother." />
+    <String Key= "Tips_Brother_2" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt; 's younger brother." />
+    <String Key= "Tips_Brother_3" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has 5 younger brothers." />
+    <String Key= "Tips_Brother_4" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has no younger brother." />
+    <String Key= "Tips_Brother_5" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; has 2 elder brothers." />
+    <String Key= "Tips_Older_11" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is older than &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt;." />
+    <String Key= "Tips_Older_12" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is older than &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt;." />
+    <String Key= "Tips_Younger_11" Value="&lt;b&gt;&lt;u&gt;{0}&lt;/u&gt;&lt;/b&gt; is younger than &lt;color=#005500&gt;&lt;u&gt;{1}&lt;/u&gt;&lt;color=#000000&gt;." />
+  </Dictionary>
+</Dictionaries>
