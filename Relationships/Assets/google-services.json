@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "985153958313",
+    "project_id": "teen-detective",
+    "storage_bucket": "teen-detective.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985153958313:android:4a234eb519ac47f55094b8",
+        "android_client_info": {
+          "package_name": "com.xl.teendetectivepuzzle"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "985153958313-4n2bfk6f04kj4lt0bs0993kt5dhtetff.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhiMNwP1XYv43G6b-gxpXn8oGfCSFeK_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "985153958313-4n2bfk6f04kj4lt0bs0993kt5dhtetff.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
