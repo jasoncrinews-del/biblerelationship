@@ -24,7 +24,7 @@ MonoBehaviour:
       RequiredDirectories: []
     - ID: 2
       IsSupported: 1
-      IsInstalled: 1
+      IsInstalled: 0
       AssetAndPackageRequired: 0
       AssetPath: Firebase
       PackageName: 
